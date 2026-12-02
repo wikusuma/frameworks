@@ -111,7 +111,16 @@ Arsitektur NUMB3RS didasarkan pada serialisasi matematika investigatif yang meny
 
 ### 3. Pipeline Generasi Prompt 10-Tahap (Execution Engine)
 Pipeline ini dieksekusi secara otomatis oleh arsitek prompter:
-$$	ext{Intent Intake} ightarrow 	ext{Variable Extraction} ightarrow 	ext{Archetype Selection} ightarrow 	ext{Epistemic Injection} ightarrow 	ext{Mathematical Framing} ightarrow 	ext{Multi-Hypothesis} ightarrow 	ext{Physical Analogy} ightarrow 	ext{Failure Boundary} ightarrow 	ext{Tactical Translation} ightarrow 	ext{Final Rendering}$$
+$$	ext{Intent Intake} 
+ightarrow 	ext{Variable Extraction} 
+ightarrow 	ext{Archetype Selection} 
+ightarrow 	ext{Epistemic Injection} 
+ightarrow 	ext{Mathematical Framing} 
+ightarrow 	ext{Multi-Hypothesis} 
+ightarrow 	ext{Physical Analogy} 
+ightarrow 	ext{Failure Boundary} 
+ightarrow 	ext{Tactical Translation} 
+ightarrow 	ext{Final Rendering}$$
 
 ### 4. Korelasi Terhadap Framework PrompTray CoT-RAG & Kompas KM 0
 - **Integrasi Inverted Sandwich**: Skema output `[SYSTEM PERSONA & CORE DIRECTIVE]` dikunci di Top Zone (*Primacy Effect*), data dan CURIOSITY Audit diisolasi di Middle Zone (`<context>`), alur penalaran H-Math & Multi-Hypothesis di Bottom Zone (`<thinking>`), dan `[TACTICAL ACTION PLAN]` mengunci format di Very Bottom Zone (*Recency Effect*).
